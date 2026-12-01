@@ -32,7 +32,7 @@ public class PushCounterPanel extends JPanel {
       this.setBackground(lightGreen);
 
       //this.setPreferredSize(new Dimension(600, 40));
-   }
+   }//end PushCounterPanel constructor
 
    /** Represents a listener for button push (action) events. */
    private class ButtonListener implements ActionListener {
@@ -48,5 +48,5 @@ public class PushCounterPanel extends JPanel {
         // }
         // push.setEnabled(false);
       }
-   }
-}
+   } //end ButtonListener class
+} //end PushCounterPanel class
